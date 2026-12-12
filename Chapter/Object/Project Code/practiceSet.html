@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practise Set</title>
+  </head>
+  <body>
+    <script>
+      let product = {
+        name: "Jeans",
+        price: 2000,
+        size: "M",
+        color: "Blue",
+        "delivery time": "5 days",
+      };
+      let copyProduct = product;
+      copyProduct.price = 2500;
+      console.log(product); // 2500
+      console.log(copyProduct); // 2500
+      console.log(product["delivery time"]); // 5 days
+
+      let obj = {
+        message: "Good Job",
+        status: "Completed",
+      };
+      console.log(obj.message); // Good Job
+      console.log(obj.status); // Completed
+
+      function isIdenticalProduct(product1, product2) {
+        return product1 === product2;
+      }
+    </script>
+  </body>
+</html>
