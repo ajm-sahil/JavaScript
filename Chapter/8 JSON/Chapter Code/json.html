@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JSON</title>
+  </head>
+  <body>
+    <script>
+      let product = {
+        name: "Jeans",
+        price: 2000,
+        size: "M",
+        color: "Blue",
+        rating: {
+          stars: 4.5,
+          reviews: 150,
+        },
+      };
+      console.log(product);
+      let productJSON = JSON.stringify(product);
+      console.log(productJSON);
+
+      let productObj = JSON.parse(productJSON);
+      console.log(productObj);
+    </script>
+  </body>
+</html>
