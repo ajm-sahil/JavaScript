@@ -7,6 +7,39 @@
   </head>
   <body>
     <script>
+      // let product = {
+      //   name: "Jeans",
+      //   price: 2000,
+      //   size: "M",
+      //   color: "Blue",
+      //   rating: {
+      //     stars: 4.5,
+      //     reviews: 150,
+      //   },
+      // };
+      // console.log(product);
+      // let productJSON = JSON.stringify(product);
+      // console.log(productJSON);
+
+      // let productObj = JSON.parse(productJSON);
+      // console.log(productObj);
+
+      // let product = {
+      //   name: "Jeans",
+      //   price: 2000,
+      //   size: "M",
+      //   color: "Blue",
+      //   rating: {
+      //     stars: 4.5,
+      //     reviews: 150,
+      //   },
+      // };
+      localStorage.setItem("Name", "Jeans");
+      localStorage.setItem("Price", 2000);
+
+      console.log("Name: " + localStorage.getItem("Name"));
+      console.log("Price: " + localStorage.getItem("Price"));
+
       let product = {
         name: "Jeans",
         price: 2000,
@@ -17,12 +50,12 @@
           reviews: 150,
         },
       };
-      console.log(product);
-      let productJSON = JSON.stringify(product);
-      console.log(productJSON);
 
-      let productObj = JSON.parse(productJSON);
-      console.log(productObj);
+      localStorage.setItem("product", JSON.stringify(product));
+      let savedProduct = JSON.parse(localStorage.getItem("product"));
+      console.log(savedProduct);
+      localStorage.removeItem("product");
+      // localStorage.clear();
     </script>
   </body>
 </html>
